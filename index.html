@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vanya — Traffic Arbitrage Specialist | Media Buyer</title>
+<meta name="description" content="Специалист по арбитражу трафика и медиабаинг. 4+ года опыта, Facebook Ads, TikTok Ads, Lead Generation, Team Management.">
+<meta property="og:title" content="Vanya — Traffic Arbitrage Specialist">
+<meta property="og:description" content="Media Buyer • Lead Generation • Creative Strategy • Team Management">
+<meta property="og:type" content="website">
+<meta property="og:image" content="vanya-photo.jpg">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23050508'/><text x='4' y='24' font-size='22' fill='%2300ffff'>V</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Space+Grotesk:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div class="preloader" id="preloader">
+  <div class="preloader-inner">
+    <div class="pre-logo">VNY<span class="pre-dot">.</span>DEV</div>
+    <div class="pre-lines">
+      <div class="pre-line" id="preLine1">INITIALIZING SYSTEM<span class="pre-dots"></span></div>
+      <div class="pre-line pre-line-2" id="preLine2">LOADING PROFILE<span class="pre-dots"></span></div>
+      <div class="pre-line pre-line-3" id="preLine3">ESTABLISHING CONNECTION<span class="pre-dots"></span></div>
+      <div class="pre-line pre-line-4" id="preLine4">ACCESS GRANTED <span class="pre-ok">[ OK ]</span></div>
+    </div>
+    <div class="pre-bar-wrap">
+      <div class="pre-bar-track">
+        <div class="pre-bar-fill" id="preBarFill"></div>
+      </div>
+      <span class="pre-pct" id="prePct">0%</span>
+    </div>
+    <div class="pre-scan" aria-hidden="true"></div>
+  </div>
+</div>
+
+<!-- SCROLL PROGRESS BAR -->
+<div class="scroll-pg-bar" id="scrollPgBar"></div>
+
+<!-- SCANLINES OVERLAY -->
+<div class="scanlines" aria-hidden="true"></div>
+<div class="noise" aria-hidden="true"></div>
+<canvas id="bgCanvas" aria-hidden="true"></canvas>
+<div id="cursorTrail" aria-hidden="true"></div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="container header-inner">
+    <div class="logo">
+      <span class="logo-bracket">[</span>
+      <span class="logo-text">VNY<span class="logo-dot">.</span>DEV</span>
+      <span class="logo-bracket">]</span>
+    </div>
+    <nav class="nav" id="nav">
+      <a href="#about" class="nav-link"><span class="nav-num">01</span>О себе</a>
+      <a href="#skills" class="nav-link"><span class="nav-num">02</span>Навыки</a>
+      <a href="#experience" class="nav-link"><span class="nav-num">03</span>Опыт</a>
+      <a href="#verticals" class="nav-link"><span class="nav-num">04</span>Вертикали</a>
+      <a href="#projects" class="nav-link"><span class="nav-num">05</span>Проекты</a>
+      <a href="#contact" class="nav-link nav-cta">Связаться</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-hud-tl" aria-hidden="true">
+    <span>SYS::ONLINE</span>
+    <span class="hud-blink">●</span>
+  </div>
+  <div class="hero-hud-tr" aria-hidden="true">
+    <span id="heroTime">00:00:00</span>
+  </div>
+  <div class="hero-hud-bl" aria-hidden="true">
+    <span>UA // UKRAINE</span>
+  </div>
+  <div class="hero-hud-br" aria-hidden="true">
+    <span>AGE: 20</span>
+  </div>
+
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <p class="hero-eyebrow"><span class="eyebrow-bracket">//</span> <span class="eyebrow-typed" id="heroEyebrow"></span></p>
+      <h1 class="hero-title">
+        <span class="title-line title-name glitch" data-text="VANYA">VANYA</span>
+        <span class="title-line title-sub">TRAFFIC ARBITRAGE</span>
+        <span class="title-line title-sub title-accent">SPECIALIST</span>
+      </h1>
+      <p class="hero-roles">
+        <span class="role-tag">Media Buyer</span>
+        <span class="role-sep">•</span>
+        <span class="role-tag">Lead Generation</span>
+        <span class="role-sep">•</span>
+        <span class="role-tag">Creative Strategy</span>
+        <span class="role-sep">•</span>
+        <span class="role-tag">Team Management</span>
+      </p>
+      <p class="hero-desc reveal">
+        Работаю в интернете с 16 лет. Привлечение трафика, генерация лидов, создание креативов, настройка рекламы и управление командами.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="https://t.me/Vanerwork" target="_blank" rel="noopener" class="btn btn-primary">
+          <span class="btn-glow"></span>
+          Написать в Telegram
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#" class="btn btn-ghost btn-download">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2v8M5 7l3 3 3-3M3 12h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Скачать CV
+        </a>
+        <a href="#about" class="btn btn-ghost">Узнать больше</a>
+      </div>
+    </div>
+
+    <div class="hero-photo-wrap reveal">
+      <div class="photo-frame">
+        <div class="photo-corner tl"></div>
+        <div class="photo-corner tr"></div>
+        <div class="photo-corner bl"></div>
+        <div class="photo-corner br"></div>
+        <div class="photo-scan"></div>
+        <img src="vanya-photo.jpg" alt="Vanya — Traffic Arbitrage Specialist" class="hero-photo">
+        <div class="photo-overlay"></div>
+        <div class="photo-hover-card">
+          <div class="phc-name">VANYA</div>
+          <div class="phc-role">Traffic Arbitrage Specialist</div>
+          <div class="phc-rows">
+            <div class="phc-row"><span class="phc-key">AGE</span><span class="phc-val">20</span></div>
+            <div class="phc-row"><span class="phc-key">COUNTRY</span><span class="phc-val">🇺🇦 Ukraine</span></div>
+            <div class="phc-row"><span class="phc-key">EXP</span><span class="phc-val">4+ years</span></div>
+            <div class="phc-row"><span class="phc-key">TG</span><span class="phc-val">@Vanerwork</span></div>
+          </div>
+          <div class="phc-status"><span class="hud-blink">●</span> OPEN TO WORK</div>
+        </div>
+        <div class="photo-label">
+          <span class="hud-blink">●</span>
+          VERIFIED SPECIALIST
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>SCROLL</span>
+    <div class="scroll-bar"><div class="scroll-progress"></div></div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats" id="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-card reveal">
+        <div class="stat-icon">⚡</div>
+        <div class="stat-num"><span class="counter" data-target="4">0</span>+</div>
+        <div class="stat-label">года опыта в интернете</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-icon">💰</div>
+        <div class="stat-num">$<span class="counter" data-target="10">0</span>K+</div>
+        <div class="stat-label">подтверждённый результат</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-icon">📘</div>
+        <div class="stat-num stat-text">FB</div>
+        <div class="stat-label">Facebook Ads — опыт работы</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-icon">🎵</div>
+        <div class="stat-num stat-text">TT</div>
+        <div class="stat-label">TikTok Ads — опыт работы</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-icon">🎯</div>
+        <div class="stat-num stat-text">LG</div>
+        <div class="stat-label">Lead Generation — практика</div>
+      </div>
+      <div class="stat-card reveal">
+        <div class="stat-icon">👥</div>
+        <div class="stat-num stat-text">TM</div>
+        <div class="stat-label">Team Management — опыт</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">// 01 / ПРОФИЛЬ</p>
+      <h2 class="section-title">О <span class="neon-cyan">себе</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p class="about-lead">Мне 20 лет. Работаю в интернете с 16 лет.</p>
+        <p>За это время получил практический опыт в привлечении трафика, создании рекламных кампаний, разработке креативов и работе с командами.</p>
+        <p>Работал самостоятельно и в командах. Постоянно изучаю новые подходы к масштабированию рекламных связок и повышению эффективности рекламных кампаний.</p>
+
+        <div class="about-why reveal">
+          <div class="why-label">// ПОЧЕМУ АРБИТРАЖ</div>
+          <p class="why-text">Меня привлекает арбитраж трафика из-за сочетания аналитики, маркетинга, психологии аудитории и возможности напрямую влиять на результат через собственные решения. Мне нравится работать с рекламными системами, тестировать гипотезы, анализировать данные и масштабировать успешные рекламные кампании.</p>
+        </div>
+
+        <div class="about-tags">
+          <span class="tag">🇺🇦 Украина</span>
+          <span class="tag">🗣 English B1</span>
+          <span class="tag">📱 Telegram: @Vanerwork</span>
+          <span class="tag">🎂 20 лет</span>
+        </div>
+      </div>
+
+      <div class="about-result reveal">
+        <div class="result-frame">
+          <div class="result-label">// CONFIRMED RESULT</div>
+          <img src="result-photo.jpg" alt="Подтверждённый результат — $10,000+" class="result-photo">
+          <div class="result-badge">
+            <span class="hud-blink">●</span>
+            $10,000+ VERIFIED
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">// 02 / НАВЫКИ</p>
+      <h2 class="section-title">Стек <span class="neon-purple">навыков</span></h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-block reveal">
+        <div class="skill-block-header">
+          <span class="skill-icon">📡</span>
+          <h3>Traffic Sources</h3>
+        </div>
+        <div class="skill-list">
+          <div class="skill-item">
+            <span class="skill-name">Facebook Ads</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">TikTok Ads</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">UBT Traffic</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="75"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Lead Generation</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="82"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-block reveal">
+        <div class="skill-block-header">
+          <span class="skill-icon">🎨</span>
+          <h3>Creative Skills</h3>
+        </div>
+        <div class="skill-list">
+          <div class="skill-item">
+            <span class="skill-name">Создание креативов</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="88"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Монтаж видео</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="72"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Рекламные материалы</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Анализ аудитории</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-block reveal">
+        <div class="skill-block-header">
+          <span class="skill-icon">⚙️</span>
+          <h3>Technical Skills</h3>
+        </div>
+        <div class="skill-list">
+          <div class="skill-item">
+            <span class="skill-name">HTML / CSS / JS</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="78"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Создание сайтов</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="75"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Telegram Bots</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="70"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Figma</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="65"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-block reveal">
+        <div class="skill-block-header">
+          <span class="skill-icon">🏆</span>
+          <h3>Management</h3>
+        </div>
+        <div class="skill-list">
+          <div class="skill-item">
+            <span class="skill-name">Управление командой</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="76"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Постановка задач</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="82"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Контроль выполнения</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="79"></div></div>
+          </div>
+          <div class="skill-item">
+            <span class="skill-name">Масштабирование</span>
+            <div class="skill-bar"><div class="skill-fill" data-w="74"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE TIMELINE -->
+<section class="experience" id="experience">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">// 03 / ПУТЬ</p>
+      <h2 class="section-title">Опыт & <span class="neon-cyan">Этапы</span></h2>
+    </div>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-dot"><span>01</span></div>
+        <div class="tl-card">
+          <div class="tl-year">2020</div>
+          <h3 class="tl-title">Старт в арбитраже</h3>
+          <p class="tl-text">Самостоятельное изучение арбитража трафика. Первые тесты, изучение рекламных систем, понимание воронок и метрик.</p>
+          <div class="tl-tags"><span>Обучение</span><span>Тесты</span></div>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot"><span>02</span></div>
+        <div class="tl-card">
+          <div class="tl-year">2021</div>
+          <h3 class="tl-title">УБТ — Условно-Бесплатный Трафик</h3>
+          <p class="tl-text">Работа с UBT-трафиком. Освоение органических и условно-бесплатных методов привлечения аудитории без прямых рекламных затрат.</p>
+          <div class="tl-tags"><span>UBT</span><span>Органика</span></div>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot"><span>03</span></div>
+        <div class="tl-card">
+          <div class="tl-year">2022</div>
+          <h3 class="tl-title">Facebook Ads</h3>
+          <p class="tl-text">Переход на платную рекламу. Работа с Facebook Ads: кабинеты, пиксели, аудитории, креативы, оптимизация ROI.</p>
+          <div class="tl-tags"><span>Facebook Ads</span><span>ROI</span><span>Пиксели</span></div>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot"><span>04</span></div>
+        <div class="tl-card">
+          <div class="tl-year">2023</div>
+          <h3 class="tl-title">TikTok Ads</h3>
+          <p class="tl-text">Освоение TikTok Ads Manager. Работа с видео-креативами, форматами рекламы, анализ performance-метрик на новой платформе.</p>
+          <div class="tl-tags"><span>TikTok Ads</span><span>Видео</span><span>Creative</span></div>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot"><span>05</span></div>
+        <div class="tl-card">
+          <div class="tl-year">2023–2024</div>
+          <h3 class="tl-title">Командная работа</h3>
+          <p class="tl-text">Работа в командах: совместная разработка связок, синхронизация с байерами, дизайнерами и аккаунт-менеджерами.</p>
+          <div class="tl-tags"><span>Teamwork</span><span>Связки</span><span>Коммуникация</span></div>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot"><span>06</span></div>
+        <div class="tl-card">
+          <div class="tl-year">2024–2025</div>
+          <h3 class="tl-title">Management & Scale</h3>
+          <p class="tl-text">Управление процессами, постановка задач, контроль команды. Участие в масштабировании успешных рекламных проектов.</p>
+          <div class="tl-tags"><span>Management</span><span>Scale</span><span>Процессы</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VERTICALS -->
+<!-- ORGANIC TRAFFIC -->
+<section class="organic" id="organic">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">// 03.5 / ОРГАНИКА</p>
+      <h2 class="section-title">Органический <span class="neon-cyan">трафик</span></h2>
+      <p class="section-sub reveal">Умею генерировать миллионы просмотров без рекламного бюджета — через контент, алгоритмы и правильную упаковку.</p>
+    </div>
+
+    <!-- Платформы -->
+    <div class="platforms-row reveal">
+      <div class="platform-card" data-platform="tiktok">
+        <div class="platform-glow"></div>
+        <div class="platform-icon-wrap">
+          <svg class="platform-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="48" height="48" rx="12" fill="#010101"/>
+            <path d="M32.5 8h-5.2v21.8c0 2.4-1.9 4.4-4.3 4.4s-4.3-2-4.3-4.4 1.9-4.4 4.3-4.4c.4 0 .8.1 1.2.2V20c-.4-.1-.8-.1-1.2-.1-5.2 0-9.5 4.3-9.5 9.5S17.8 39 23 39s9.5-4.3 9.5-9.5V20.3c2 1.4 4.4 2.2 7 2.2v-5.2c-3.9 0-7-3.1-7-7h.0z" fill="white"/>
+            <path d="M32.5 8h-5.2v21.8c0 2.4-1.9 4.4-4.3 4.4s-4.3-2-4.3-4.4 1.9-4.4 4.3-4.4c.4 0 .8.1 1.2.2V20c-.4-.1-.8-.1-1.2-.1-5.2 0-9.5 4.3-9.5 9.5S17.8 39 23 39s9.5-4.3 9.5-9.5V20.3c2 1.4 4.4 2.2 7 2.2v-5.2c-3.9 0-7-3.1-7-7h.0z" fill="#69C9D0" opacity="0.6" transform="translate(1,1)"/>
+          </svg>
+        </div>
+        <div class="platform-name">TikTok</div>
+        <div class="platform-stat"><span class="counter-views" data-target="50">0</span>M+ просмотров</div>
+        <div class="platform-desc">Вирусные крео, алгоритмы рекомендаций, UGC-контент под партнёрку</div>
+        <div class="platform-chips"><span>Organic</span><span>Viral</span><span>UGC</span></div>
+      </div>
+
+      <div class="platform-card" data-platform="instagram">
+        <div class="platform-glow"></div>
+        <div class="platform-icon-wrap">
+          <svg class="platform-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="igGrad" x1="0" y1="48" x2="48" y2="0">
+                <stop offset="0%" stop-color="#f09433"/>
+                <stop offset="25%" stop-color="#e6683c"/>
+                <stop offset="50%" stop-color="#dc2743"/>
+                <stop offset="75%" stop-color="#cc2366"/>
+                <stop offset="100%" stop-color="#bc1888"/>
+              </linearGradient>
+            </defs>
+            <rect width="48" height="48" rx="12" fill="url(#igGrad)"/>
+            <rect x="12" y="12" width="24" height="24" rx="7" stroke="white" stroke-width="2.5" fill="none"/>
+            <circle cx="24" cy="24" r="6" stroke="white" stroke-width="2.5" fill="none"/>
+            <circle cx="33" cy="15" r="1.8" fill="white"/>
+          </svg>
+        </div>
+        <div class="platform-name">Instagram</div>
+        <div class="platform-stat"><span class="counter-views" data-target="30">0</span>M+ просмотров</div>
+        <div class="platform-desc">Reels, Stories, воронки через профиль и ссылки в bio</div>
+        <div class="platform-chips"><span>Reels</span><span>Stories</span><span>Funnel</span></div>
+      </div>
+
+      <div class="platform-card" data-platform="youtube">
+        <div class="platform-glow"></div>
+        <div class="platform-icon-wrap">
+          <svg class="platform-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="48" height="48" rx="12" fill="#FF0000"/>
+            <path d="M39 16.5s-.4-2.6-1.6-3.8c-1.5-1.6-3.2-1.6-4-1.7C28.8 10.7 24 10.7 24 10.7s-4.8 0-9.4.3c-.8.1-2.5.1-4 1.7C9.4 13.9 9 16.5 9 16.5S8.6 19.5 8.6 22.5v2.8c0 3 .4 6 .4 6s.4 2.6 1.6 3.8c1.5 1.6 3.5 1.5 4.4 1.7C17.9 37 24 37 24 37s4.8 0 9.4-.3c.8-.1 2.5-.1 4-1.7 1.2-1.2 1.6-3.8 1.6-3.8s.4-3 .4-6v-2.8c0-3-.4-6-.4-6zM21 29v-9.5l8.5 4.8L21 29z" fill="white"/>
+          </svg>
+        </div>
+        <div class="platform-name">YouTube</div>
+        <div class="platform-stat"><span class="counter-views" data-target="15">0</span>M+ просмотров</div>
+        <div class="platform-desc">Shorts и длинные форматы, SEO-оптимизация, монетизация через офферы</div>
+        <div class="platform-chips"><span>Shorts</span><span>SEO</span><span>Monetize</span></div>
+      </div>
+    </div>
+
+    <!-- Как это работает — флоу -->
+    <div class="organic-flow reveal">
+      <div class="flow-label">// КАК ЭТО РАБОТАЕТ</div>
+      <div class="flow-steps">
+        <div class="flow-step">
+          <div class="flow-step-icon">🎬</div>
+          <div class="flow-step-title">Контент</div>
+          <div class="flow-step-text">Создаю вирусные видео под алгоритм платформы</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="flow-step-icon">👀</div>
+          <div class="flow-step-title">Просмотры</div>
+          <div class="flow-step-text">Миллионы органических показов без бюджета</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="flow-step-icon">🔗</div>
+          <div class="flow-step-title">Партнёрка</div>
+          <div class="flow-step-text">Трафик уходит на партнёрскую ссылку / оффер</div>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step">
+          <div class="flow-step-icon">💰</div>
+          <div class="flow-step-title">Доход</div>
+          <div class="flow-step-text">Получаю комиссию за каждую конверсию</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Деньги летят -->
+    <div class="money-rain" aria-hidden="true" id="moneyRain"></div>
+
+    <!-- Что умею в органике -->
+    <div class="organic-skills-grid">
+      <div class="organic-skill-card reveal">
+        <div class="osk-icon">📈</div>
+        <div class="osk-title">Понимание алгоритмов</div>
+        <div class="osk-text">Знаю как работает рекомендательная система TikTok, Instagram Reels и YouTube Shorts — что нужно делать чтобы видео залетело в рекомендации</div>
+      </div>
+      <div class="organic-skill-card reveal">
+        <div class="osk-icon">🎭</div>
+        <div class="osk-title">Виральные крео</div>
+        <div class="osk-text">Умею делать контент который смотрят до конца. Хуки, монтаж, нарративы — всё это влияет на удержание аудитории и распространение</div>
+      </div>
+      <div class="organic-skill-card reveal">
+        <div class="osk-icon">🔗</div>
+        <div class="osk-title">Воронка под партнёрку</div>
+        <div class="osk-text">Органический трафик грамотно направляю на партнёрские офферы через bio, pinned-посты, ссылки в описании и прямые призывы в контенте</div>
+      </div>
+      <div class="organic-skill-card reveal">
+        <div class="osk-icon">📊</div>
+        <div class="osk-title">Аналитика и масштаб</div>
+        <div class="osk-text">Анализирую метрики: retention, CTR, shares. На основе данных понимаю что работает и масштабирую успешные форматы</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="verticals" id="verticals">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">// 04 / ВЕРТИКАЛИ</p>
+      <h2 class="section-title">Рабочие <span class="neon-purple">вертикали</span></h2>
+    </div>
+    <div class="verticals-grid">
+      <div class="vertical-card reveal">
+        <div class="vert-glow vert-glow-cyan"></div>
+        <div class="vert-icon">🎰</div>
+        <div class="vert-code">VERT_01</div>
+        <h3 class="vert-title">Gambling</h3>
+        <p class="vert-text">Работа с гемблинг-офферами: казино, слоты, онлайн-игры. Понимание специфики вертикали, клоакинг, аппрув трафика.</p>
+        <div class="vert-chips">
+          <span>Facebook</span><span>TikTok</span><span>UBT</span>
+        </div>
+      </div>
+      <div class="vertical-card reveal">
+        <div class="vert-glow vert-glow-purple"></div>
+        <div class="vert-icon">⚽</div>
+        <div class="vert-code">VERT_02</div>
+        <h3 class="vert-title">Betting</h3>
+        <p class="vert-text">Беттинг-офферы: ставки на спорт, лиги, события. Настройка связок под события, сезонные запуски, высокий FTD.</p>
+        <div class="vert-chips">
+          <span>Facebook</span><span>Lead Gen</span><span>Creative</span>
+        </div>
+      </div>
+      <div class="vertical-card reveal">
+        <div class="vert-glow vert-glow-pink"></div>
+        <div class="vert-icon">📚</div>
+        <div class="vert-code">VERT_03</div>
+        <h3 class="vert-title">Online Education</h3>
+        <p class="vert-text">Образовательные офферы: курсы, вебинары, подписки. Воронки через лендинги, лидогенерация, работа с конверсиями.</p>
+        <div class="vert-chips">
+          <span>TikTok</span><span>Lead Gen</span><span>Funnel</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">// 05 / ПОРТФОЛИО</p>
+      <h2 class="section-title">Проекты & <span class="neon-cyan">Работы</span></h2>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <div class="project-visual">
+          <div class="project-mockup pm-web">
+            <div class="pm-bar"><span></span><span></span><span></span></div>
+            <div class="pm-body">
+              <div class="pm-line"></div><div class="pm-line short"></div>
+              <div class="pm-block"></div>
+              <div class="pm-line"></div><div class="pm-line short"></div>
+            </div>
+          </div>
+          <div class="project-overlay-label">WEB DEV</div>
+        </div>
+        <div class="project-info">
+          <span class="project-num">01</span>
+          <h3 class="project-title">Разработка сайтов</h3>
+          <p class="project-text">Лендинги и посадочные страницы под офферы. HTML/CSS/JS. Оптимизация конверсии, быстрая загрузка.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span><span>Landing</span></div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-visual">
+          <div class="project-mockup pm-tg">
+            <div class="pm-tg-header">
+              <div class="pm-tg-avatar"></div>
+              <span>Bot</span>
+              <span class="hud-blink">●</span>
+            </div>
+            <div class="pm-tg-msg">Привет! Нажмите /start</div>
+            <div class="pm-tg-btn">/start</div>
+            <div class="pm-tg-msg pm-tg-out">Готово ✓</div>
+          </div>
+          <div class="project-overlay-label">TG BOT</div>
+        </div>
+        <div class="project-info">
+          <span class="project-num">02</span>
+          <h3 class="project-title">Telegram Боты</h3>
+          <p class="project-text">Автоматизация рабочих процессов, уведомления, лидогенерация через Telegram-ботов.</p>
+          <div class="project-tags"><span>Python</span><span>API</span><span>Automation</span></div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-visual">
+          <div class="project-mockup pm-ad">
+            <div class="pm-ad-header">AD CAMPAIGN</div>
+            <div class="pm-ad-chart">
+              <div class="pm-bar-chart">
+                <div class="pm-bar-item" style="height:40%"></div>
+                <div class="pm-bar-item" style="height:60%"></div>
+                <div class="pm-bar-item" style="height:45%"></div>
+                <div class="pm-bar-item" style="height:80%"></div>
+                <div class="pm-bar-item" style="height:70%"></div>
+                <div class="pm-bar-item" style="height:95%"></div>
+              </div>
+            </div>
+            <div class="pm-ad-roi">ROI +230%</div>
+          </div>
+          <div class="project-overlay-label">AD BUNDLE</div>
+        </div>
+        <div class="project-info">
+          <span class="project-num">03</span>
+          <h3 class="project-title">Рекламные связки</h3>
+          <p class="project-text">Полные рекламные связки: крео → лендинг → оффер. Оптимизация под KPI, масштабирование прибыльных кампаний.</p>
+          <div class="project-tags"><span>Facebook</span><span>TikTok</span><span>ROI</span></div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-visual">
+          <div class="project-mockup pm-leads">
+            <div class="pm-leads-title">LEADS FLOW</div>
+            <div class="pm-leads-items">
+              <div class="pm-lead-item"><span class="hud-blink">●</span> Lead #1 — CONVERTED</div>
+              <div class="pm-lead-item"><span class="hud-blink">●</span> Lead #2 — CONVERTED</div>
+              <div class="pm-lead-item"><span class="hud-blink">●</span> Lead #3 — PENDING</div>
+              <div class="pm-lead-item"><span class="hud-blink">●</span> Lead #4 — CONVERTED</div>
+            </div>
+            <div class="pm-leads-stat">CR: 38%</div>
+          </div>
+          <div class="project-overlay-label">LEAD GEN</div>
+        </div>
+        <div class="project-info">
+          <span class="project-num">04</span>
+          <h3 class="project-title">Генерация лидов</h3>
+          <p class="project-text">Системы генерации лидов под образовательные и финансовые офферы. Воронки, квизы, форм-фактор под целевую аудиторию.</p>
+          <div class="project-tags"><span>Lead Gen</span><span>Funnel</span><span>CRM</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="tools" id="tools">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">// 05.5 / ИНСТРУМЕНТЫ</p>
+      <h2 class="section-title">Рабочий <span class="neon-cyan">стек</span></h2>
+    </div>
+    <div class="tools-grid">
+
+      <div class="tool-category reveal">
+        <div class="tool-cat-label">// AD PLATFORMS</div>
+        <div class="tool-items">
+          <div class="tool-item">
+            <div class="tool-icon ti-fb">f</div>
+            <span>Facebook Ads Manager</span>
+          </div>
+          <div class="tool-item">
+            <div class="tool-icon ti-tt">T</div>
+            <span>TikTok Ads Manager</span>
+          </div>
+          <div class="tool-item">
+            <div class="tool-icon ti-g">G</div>
+            <span>Google Ads</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-category reveal">
+        <div class="tool-cat-label">// ANALYTICS & TRACKING</div>
+        <div class="tool-items">
+          <div class="tool-item">
+            <div class="tool-icon ti-k">K</div>
+            <span>Keitaro Tracker</span>
+          </div>
+          <div class="tool-item">
+            <div class="tool-icon ti-b">B</div>
+            <span>BeMob</span>
+          </div>
+          <div class="tool-item">
+            <div class="tool-icon ti-px">Px</div>
+            <span>FB Pixel / CAPI</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-category reveal">
+        <div class="tool-cat-label">// CREATIVE TOOLS</div>
+        <div class="tool-items">
+          <div class="tool-item">
+            <div class="tool-icon ti-fig">◈</div>
+            <span>Figma</span>
+          </div>
+          <div class="tool-item">
+            <div class="tool-icon ti-cc">▶</div>
+            <span>CapCut / Premiere</span>
+          </div>
+          <div class="tool-item">
+            <div class="tool-icon ti-ps">Ps</div>
+            <span>Photoshop</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-category reveal">
+        <div class="tool-cat-label">// DEV & AUTOMATION</div>
+        <div class="tool-items">
+          <div class="tool-item">
+            <div class="tool-icon ti-tg">✈</div>
+            <span>Telegram Bots API</span>
+          </div>
+          <div class="tool-item">
+            <div class="tool-icon ti-html">{ }</div>
+            <span>HTML / CSS / JS</span>
+          </div>
+          <div class="tool-item">
+            <div class="tool-icon ti-wp">W</div>
+            <span>WordPress</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="education" id="education">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">// 06 / ОБРАЗОВАНИЕ</p>
+      <h2 class="section-title">Образо<span class="neon-purple">вание</span></h2>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <div class="edu-icon">💻</div>
+        <div class="edu-body">
+          <div class="edu-code">EDU_01</div>
+          <h3 class="edu-title">Компьютерная инженерия</h3>
+          <p class="edu-text">Техническая база: алгоритмы, архитектура систем, программирование. Формирует инженерный подход к решению задач.</p>
+          <div class="edu-chips"><span>CS</span><span>Engineering</span><span>Tech</span></div>
+        </div>
+      </div>
+      <div class="edu-card reveal">
+        <div class="edu-icon">📊</div>
+        <div class="edu-body">
+          <div class="edu-code">EDU_02</div>
+          <h3 class="edu-title">Экономика</h3>
+          <p class="edu-text">Понимание рынков, финансовых потоков, экономических процессов. Применяется в анализе рекламных бюджетов и ROI.</p>
+          <div class="edu-chips"><span>Economics</span><span>Finance</span><span>Analytics</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-inner">
+      <div class="contact-glow-bg" aria-hidden="true"></div>
+      <div class="section-head reveal">
+        <p class="eyebrow">// 07 / КОНТАКТ</p>
+        <h2 class="section-title">Готов к <span class="neon-cyan">работе</span></h2>
+      </div>
+      <p class="contact-desc reveal">Открыт для предложений о сотрудничестве. Напишите в Telegram — отвечаю быстро.</p>
+
+      <div class="contact-card reveal">
+        <div class="contact-card-corner tl"></div>
+        <div class="contact-card-corner tr"></div>
+        <div class="contact-card-corner bl"></div>
+        <div class="contact-card-corner br"></div>
+        <div class="contact-avatar">
+          <img src="vanya-photo.jpg" alt="Vanya">
+        </div>
+        <div class="contact-info">
+          <div class="contact-name">VANYA</div>
+          <div class="contact-role">Traffic Arbitrage Specialist</div>
+          <div class="contact-handle">@Vanerwork</div>
+        </div>
+        <a href="https://t.me/Vanerwork" target="_blank" rel="noopener" class="btn btn-primary btn-large">
+          <span class="btn-glow"></span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M22 4L2.5 11.5L9 14L11.5 21.5L15 16L20 19.5L22 4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M9 14L18 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          Написать в Telegram
+        </a>
+      </div>
+
+      <div class="contact-status reveal">
+        <span class="hud-blink">●</span>
+        <span>СТАТУС: ОТКРЫТ ДЛЯ ОФФЕРОВ</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="logo">
+      <span class="logo-bracket">[</span>
+      <span class="logo-text">VNY<span class="logo-dot">.</span>DEV</span>
+      <span class="logo-bracket">]</span>
+    </div>
+    <span class="footer-copy">© 2025 Vanya // Traffic Arbitrage Specialist</span>
+    <a href="https://t.me/Vanerwork" target="_blank" class="footer-tg">@Vanerwork</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
